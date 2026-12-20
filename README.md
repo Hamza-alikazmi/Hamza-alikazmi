@@ -1,8 +1,8 @@
-<h1 align="center">Hi 👋, I'm Mr Shah</h1>
-<h3 align="center">BS IT Student | Software Engineer | Tech Enthusiast</h3>
+<h1 align="center">Hi, I'm Mr Shah</h1>
+<h3 align="center">BS IT Student | Software Engineer | Certified Ethical Hacker</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile;BS+IT+Student;Web+Developer;Learning+C%23+%7C+.NET+%7C+Machine+Learning;Python+Developer;Ubuntu+Customization+Enthusiast" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile;BS+IT+Student;Web+Developer;Learning+C%23+%7C+.NET+%7C+Machine+Learning;Python+Developer;Javascript+Developer;Certified+Ethical+Hacker" />
 </p>
 
 ---
