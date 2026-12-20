@@ -32,21 +32,6 @@ Software Engineer · Full-Stack Developer · Ethical Hacker · BS IT Graduate
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| [CricketVision](https://github.com/Hamza-alikazmi/CricketVision) | Cricket analytics and computer vision application |
-| [E-MediGo](https://github.com/Hamza-alikazmi) | Healthcare platform spanning web and mobile experiences |
-| [Skill Spectrum](https://github.com/Hamza-alikazmi) | EdTech platform for skills, learning, and educational services |
-| [Pak Sim Database](https://github.com/Hamza-alikazmi) | Node.js-based data management application |
-| [SimDataSearcher](https://github.com/Hamza-alikazmi) | Data extraction and search automation tooling |
-| [Smart Robo](https://github.com/Hamza-alikazmi) | Raspberry Pi and Arduino robotics experiments |
-
-> I also work with Angular, Flutter, Electron, Ionic, machine learning, PDF processing, automation, cloud storage, and AI-driven applications.
-
----
-
 ## 📊 GitHub Overview
 
 <p align="center">
