@@ -79,11 +79,9 @@ Software Engineer · Full-Stack Developer · Ethical Hacker · BS IT Graduate
   <a href="mailto:63kazmi.edu@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+   <img src="https://komarev.com/ghpvc/?username=Hamza-alikazmi&style=for-the-badge&color=36BCF7" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Hamza-alikazmi&style=for-the-badge&color=36BCF7" />
-</p>
 
 <p align="center">
   ⭐ <strong>Thanks for visiting — feel free to explore my repositories and collaborate!</strong>
